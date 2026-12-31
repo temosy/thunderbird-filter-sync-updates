@@ -3,9 +3,9 @@
     "tbfilter-lan@local.invalid": {
       "updates": [
         {
-          "version": "2.9.0",
-          "update_link": "https://raw.githubusercontent.com/temosy/thunderbird-filter-sync-updates/main/v2.9.0/TBFilterSync.xpi",
-          "update_hash": "sha256:20566355c484ef76859d65dc087aa87b590da32404b5a38eb59d0cd8f1c5de75",
+          "version": "2.10.0",
+          "update_link": "https://raw.githubusercontent.com/temosy/thunderbird-filter-sync-updates/main/v2.10.0/TBFilterSync.xpi",
+          "update_hash": "sha256:e93d3265ba6a9984cce2fdcb002cb703db30942dfd92f8bc7a668684c1958f79",
           "applications": {
             "gecko": {
               "strict_min_version": "128.0"
